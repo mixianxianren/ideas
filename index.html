@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>灵感库</title>
+<meta name="description" content="随手记下好观点、好项目、好工具，DeepSeek 帮你提炼成卡片，数据只存在本机">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="灵感库">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f5f4f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15141b" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top"></header>
+<main id="view" aria-live="polite"></main>
+<nav class="tabbar" id="tabbar">
+  <button data-act="tab" data-tab="record" class="on"><span class="ti">✎&#xFE0E;</span><span>记一条</span></button>
+  <button data-act="tab" data-tab="library"><span class="ti">❖&#xFE0E;</span><span>灵感库</span></button>
+  <button data-act="tab" data-tab="review"><span class="ti">✦&#xFE0E;</span><span>复盘</span></button>
+  <button data-act="tab" data-tab="settings"><span class="ti">⚙&#xFE0E;</span><span>设置</span></button>
+</nav>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<noscript><p style="padding:24px">灵感库需要开启 JavaScript 才能用。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
